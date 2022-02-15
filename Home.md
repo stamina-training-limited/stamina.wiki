@@ -14,7 +14,7 @@ Stamina Training Limited
 
 **CXO:** Jacobo Jorge Hermida
 
-## Nombre de aplicación:
+## Nombre de la aplicación:
 Stamina
 ## Descripción funcional inicial
 Diseñar e implementar una aplicación para dispositivos móviles Android que permita el seguimiento y el registro de actividades deportivas. Las actividades contempladas son: caminatas, running y ciclismo. 
