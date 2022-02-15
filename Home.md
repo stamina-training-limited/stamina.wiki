@@ -5,9 +5,13 @@ Repositorio para la práctica de APM 2021/2022
 Stamina Training Limited
 ## Miembros y roles:
 **CEO:** Pablo García Vila
+
 **COO:** Manuel Couto Pintos
+
 **CTO:** Manuel Couto Carril
+
 **CDO:** José Antonio Figueiras Martínez
+
 **CXO:** Jacobo Jorge Hermida
 
 ## Nombre de aplicación:
