@@ -29,3 +29,11 @@ Desde el feed, los usuarios pueden comentar y marcar como me gusta las actividad
 Para agregar a los usuarios, Strava permite buscarlos por login, mediante los contactos o mediante redes sociales como Facebook u otras.
 
 Este resumen de funcionalidades de Strava son muy interesantes para Stamina y todas ellas se incluirán en la aplicación.
+
+# Correr, Caminar y Trotar con GPS Rastreador
+
+La app para correr de Leap, es una app para perder peso. Ofrece una serie de funcionalidades para ayudarte a mantener la motivación y conseguir distintos objetivos de fitness, como incrementar tu ritmo. Como funcionalidad especial, dispone de un entrenador por voz para ayudarte con la motivación. 
+
+Realiza un seguimiento de las estadísticas al correr, registra las rutas con el GPS en tiempo real y te ayuda a mejorar tu rendimiento al correr con análisis detallados y gráficos informativos. La app recopila todas las estadísticas clave, como la distancia, el tiempo, la velocidad, las calorías quemadas, la elevación, etc.
+
+
