@@ -37,3 +37,4 @@ La app para correr de Leap, es una app para perder peso. Ofrece una serie de fun
 Realiza un seguimiento de las estadísticas al correr, registra las rutas con el GPS en tiempo real y te ayuda a mejorar tu rendimiento al correr con análisis detallados y gráficos informativos. La app recopila todas las estadísticas clave, como la distancia, el tiempo, la velocidad, las calorías quemadas, la elevación, etc.
 
 
+A continuación se muestran algunas capturas de sus funcionalidades: 
