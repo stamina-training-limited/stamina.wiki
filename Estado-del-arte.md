@@ -38,3 +38,16 @@ Realiza un seguimiento de las estadísticas al correr, registra las rutas con el
 
 
 A continuación se muestran algunas capturas de sus funcionalidades: 
+
+# Nike Run Club: running tracker
+
+Esta aplicación está desarrollada por Nike y tiene como objetivo ofrecerte una manera de seguir las rutas de running que haces diariamente, en este caso tienen como objetivo la competición con uno mismo y con otra gente, parte de las funcionalidades que nosotros queremos llevar a cabo con la clasificación de cada ruta entre amigos y así fomentar una competitividad sana al igual que podemos encontrar en esta aplicación, que compara el número de kilómetros  recorridos entre amigos como vemos en esta imagen:
+
+<img src="https://user-images.githubusercontent.com/72090636/155011496-c38ddc93-179d-4b4f-aa12-47cbfd4c4c8a.jpg" alt="clasificacion_nike" width="200"/>
+
+Además al igual que en Strava también podemos registrar la actividad que hemos realizado con datos como la ruta que hemos hecho con una imagen del mapa, kilómetros recorridos y el tiempo.
+
+<img  src="https://user-images.githubusercontent.com/72090636/155011675-a03537fb-0ca5-4905-9bd6-b283f4fc2a2d.jpg" alt="registro_nike" width="200"/> 
+
+
+ 
