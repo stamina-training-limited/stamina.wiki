@@ -1,0 +1,1 @@
+[Arquitectura de comunicaciones](https://drive.google.com/file/d/1mBuISl-hXhnLXFA3CbGHikTbbg0Dwuu-/view?usp=sharing)
