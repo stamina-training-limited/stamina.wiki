@@ -39,17 +39,17 @@ Realiza un seguimiento de las estadísticas al correr, registra las rutas con el
 
 A continuación se muestran algunas capturas de sus funcionalidades: 
 
-![Screenshot_20220220-110211_Map Runner](https://user-images.githubusercontent.com/24291585/155282945-da85e9a7-a570-4267-8972-5cd2c05f3b53.jpg)
+<img src="https://user-images.githubusercontent.com/24291585/155282945-da85e9a7-a570-4267-8972-5cd2c05f3b53.jpg" alt="comentario strava" width="200"/>
 
-![Screenshot_20220220-110241_Map Runner](https://user-images.githubusercontent.com/24291585/155282960-2da2da8f-2fec-4882-a160-2bc8004bfadf.jpg)
+<img src="https://user-images.githubusercontent.com/24291585/155282960-2da2da8f-2fec-4882-a160-2bc8004bfadf.jpg" alt="comentario strava" width="200"/>
 
-![Screenshot_20220220-110258_Map Runner](https://user-images.githubusercontent.com/24291585/155282999-478ea09d-cf79-4266-9190-3a7e711b3e67.jpg)
+<img src="https://user-images.githubusercontent.com/24291585/155282999-478ea09d-cf79-4266-9190-3a7e711b3e67.jpg" alt="comentario strava" width="200"/>
 
-![Screenshot_20220220-110304_Map Runner](https://user-images.githubusercontent.com/24291585/155283014-63e8181a-ad5e-4763-aefb-6007e9e1bb6f.jpg)
+<img src="https://user-images.githubusercontent.com/24291585/155283014-63e8181a-ad5e-4763-aefb-6007e9e1bb6f.jpg" alt="comentario strava" width="200"/>
 
-![Screenshot_20220220-110316_Map Runner](https://user-images.githubusercontent.com/24291585/155283022-b651b1b4-85ed-4100-8a56-f4157e437971.jpg)
+<img src="https://user-images.githubusercontent.com/24291585/155283022-b651b1b4-85ed-4100-8a56-f4157e437971.jpg" alt="comentario strava" width="200"/>
 
-![Screenshot_20220220-110325_Map Runner](https://user-images.githubusercontent.com/24291585/155283036-3270acf0-a7ab-487e-b108-ae0d0400113e.jpg)
+<img src="https://user-images.githubusercontent.com/24291585/155283036-3270acf0-a7ab-487e-b108-ae0d0400113e.jpg" alt="comentario strava" width="200"/>
 
 
 # Nike Run Club: running tracker
