@@ -73,9 +73,15 @@ También permite visualizar de forma global, como ha sido el nivel de entrenamie
 
 # Nike Run Club: running tracker
 
-Esta aplicación está desarrollada por Nike y tiene como objetivo ofrecerte una manera de seguir las rutas de running que haces diariamente, en este caso tienen como objetivo la competición con uno mismo y con otra gente, parte de las funcionalidades que nosotros queremos llevar a cabo con la clasificación de cada ruta entre amigos y así fomentar una competitividad sana al igual que podemos encontrar en esta aplicación, que compara el número de kilómetros  recorridos entre amigos como vemos en esta imagen:
+Esta aplicación está desarrollada por Nike y tiene como objetivo ofrecerte una manera de seguir las rutas de running que haces diariamente, en este caso tienen como objetivo la competición con uno mismo y con otra gente, parte de las funcionalidades que nosotros queremos llevar a cabo con la clasificación de cada ruta entre amigos.
+
+## Competicion entre amigos
+
+Nike Run Club nos permite crear una clasificación que compara el número de kilómetros  recorridos entre amigos como vemos en esta imagen:
 
 <img src="https://user-images.githubusercontent.com/72090636/155011496-c38ddc93-179d-4b4f-aa12-47cbfd4c4c8a.jpg" alt="clasificacion_nike" width="200"/>
+
+## Registro de actividad 
 
 Además al igual que en Strava también podemos registrar la actividad que hemos realizado con datos como la ruta que hemos hecho con una imagen del mapa, kilómetros recorridos y el tiempo.
 
@@ -85,7 +91,7 @@ Además al igual que en Strava también podemos registrar la actividad que hemos
 
 Otra de las aplicaciones más populares para dispositivos móviles es Garmin Connect\footnote{\url{https://connect.garmin.com/}} . Esta aplicación es tan popular debido a que es la app oficial para dispositivos Garmin. Tiene unas funcionalidades más centradas en la estadística y entrenamientos específicos, y dista de Strava en que no tiene enfoque de red social. Por tanto, las funcionalidades más destacadas de la app y que se desean implementar en Stamina son las siguientes:
 
-## Perifl del deportista
+## Perfil del deportista
 
 Garmin Connect también cuenta con un perfil en donde se muestran todas las actividades que ha realizado el deportista ordenadas por fecha. Esta funcionalidad es imprescindible para Stamina.
 
