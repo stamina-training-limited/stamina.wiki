@@ -4,29 +4,37 @@
 
 A continuación se presentan capturas de las funcionalidades más interesantes y que se desean lograr en la aplicación Stamina:
 
-<img src="https://user-images.githubusercontent.com/50220451/154754676-1d08ea35-f59f-4fbd-bf02-a3bebd7603af.jpg" alt="mapa strava" width="200"/>
+## Registro de actividad
 
 Una de las funcionalidades centrales de Strava es el registro de una actividad. Para ello tiene la sección registro, en donde aparece un mapa de las coordenadas actuales. Además, en una barra inferior, aparecen opciones para configurar la futura actividad que se va a registrar, como por ejemplo seleccionar el tipo de actividad (running, ciclismo...), si queremos registrar las pulsaciones o no...
 
-<img src="https://user-images.githubusercontent.com/50220451/154754680-2122d749-a676-4614-b8a2-0a388323e82b.jpg" alt="Registro strava" width="200"/>
+<img src="https://user-images.githubusercontent.com/50220451/154754676-1d08ea35-f59f-4fbd-bf02-a3bebd7603af.jpg" alt="mapa strava" width="200"/>
 
 Una vez se han seleccionado los parámetros deseados, si se pulsa en iniciar, empezará el registro de la actividad. Para esto existe una pantalla derivada de la figura 1, en donde se presentan varios datos de la actividad en directo a medida que se va registrando. Entre estos datos se presenta el tiempo transcurrido, la distancia, velocidad media... los cuales pueden ser interesantes para Stamina. Una vez finalizada, la actividad se puede guardar y configurar como pública o privada de cara al apartado social, lo que se verá a continuación.
 
-<img src="https://user-images.githubusercontent.com/50220451/154754679-7f80d0c9-5447-4db8-a137-15c002eef80b.jpg" alt="perfil_strava" width="200"/>
+<img src="https://user-images.githubusercontent.com/50220451/154754680-2122d749-a676-4614-b8a2-0a388323e82b.jpg" alt="Registro strava" width="200"/>
+
+## Perfil de atleta
 
 Todas estas actividades quedan registradas en el perfil de un atleta, en donde se puede ver además de sus actividades, información asociada del mismo, así como consultar su lista de amigos o seguidores entre otras estadísticas, lo que se considera interesante para Stamina.
 
-<img src="https://user-images.githubusercontent.com/50220451/154754672-25e0ee57-7147-4754-a38d-0f8f61cfaf32.jpg" alt="feed strava" width="200"/>
+<img src="https://user-images.githubusercontent.com/50220451/154754679-7f80d0c9-5447-4db8-a137-15c002eef80b.jpg" alt="perfil_strava" width="200"/>
+
+## Feed social
 
 Strava también ofrece la funcionalidad de un feed, en donde se pueden ver las actividades publicas y ordenadas por fecha de realización, de los amigos agregados.
 
-<img src="https://user-images.githubusercontent.com/50220451/154754667-1ce72f41-13fc-418b-bfef-63a704b20869.jpg" alt="comentario strava" width="200"/>
+<img src="https://user-images.githubusercontent.com/50220451/154754672-25e0ee57-7147-4754-a38d-0f8f61cfaf32.jpg" alt="feed strava" width="200"/>
 
 Desde el feed, los usuarios pueden comentar y marcar como me gusta las actividades de sus amigos.
 
-<img src="https://user-images.githubusercontent.com/50220451/154754664-3f64ca96-4e83-43c7-a104-50ea60e77dcd.jpg" alt="busqueda amigos" width="200"/>
+<img src="https://user-images.githubusercontent.com/50220451/154754667-1ce72f41-13fc-418b-bfef-63a704b20869.jpg" alt="comentario strava" width="200"/>
+
+## Agregar usuarios
 
 Para agregar a los usuarios, Strava permite buscarlos por login, mediante los contactos o mediante redes sociales como Facebook u otras.
+
+<img src="https://user-images.githubusercontent.com/50220451/154754664-3f64ca96-4e83-43c7-a104-50ea60e77dcd.jpg" alt="busqueda amigos" width="200"/>
 
 Este resumen de funcionalidades de Strava son muy interesantes para Stamina y todas ellas se incluirán en la aplicación.
 
@@ -72,6 +80,35 @@ Esta aplicación está desarrollada por Nike y tiene como objetivo ofrecerte una
 Además al igual que en Strava también podemos registrar la actividad que hemos realizado con datos como la ruta que hemos hecho con una imagen del mapa, kilómetros recorridos y el tiempo.
 
 <img  src="https://user-images.githubusercontent.com/72090636/155011675-a03537fb-0ca5-4905-9bd6-b283f4fc2a2d.jpg" alt="registro_nike" width="200"/> 
+
+# Garmin Connect
+
+Otra de las aplicaciones más populares para dispositivos móviles es Garmin Connect\footnote{\url{https://connect.garmin.com/}} . Esta aplicación es tan popular debido a que es la app oficial para dispositivos Garmin. Tiene unas funcionalidades más centradas en la estadística y entrenamientos específicos, y dista de Strava en que no tiene enfoque de red social. Por tanto, las funcionalidades más destacadas de la app y que se desean implementar en Stamina son las siguientes:
+
+## Perifl del deportista
+
+Garmin Connect también cuenta con un perfil en donde se muestran todas las actividades que ha realizado el deportista ordenadas por fecha. Esta funcionalidad es imprescindible para Stamina.
+
+<img  src="https://user-images.githubusercontent.com/50220451/155344168-01659848-4d2c-4b92-b566-ff7b44f9d37a.jpg" alt="Perfil" width="200"/> 
+
+## Detalle de actividad
+
+Se presenta el resumen de las actividades de manera que se puede visualizar el mapa y unos datos de resumen como distancia, velocidad media o calorias entre otros.
+
+<img  src="https://user-images.githubusercontent.com/50220451/155344166-f32d5e0c-0982-4b1a-af73-20137935dc47.jpg" alt="Resumen actividad" width="200"/>
+
+## Conexión con amigos
+
+Aun que no tiene la parte de red social que sí presentan otras aplicaciones como Strava, si que permite agregar amigos y realizar retos con ellos. La parte más interesante de cara a Stamina es la búsqueda de amigos.
+
+<img  src="https://user-images.githubusercontent.com/50220451/155344173-34ba4e4a-563e-4918-9426-2272191e9fd5.jpg" alt="Agregar" width="200"/> 
+
+## Creación de rutas
+
+Una de las funcionalidades que resultan muy interesantes de Garmin Connect es la creación de rutas para realizar un posterior entrenamiento en ellas.
+
+<img  src="https://user-images.githubusercontent.com/50220451/155344174-fcaf530b-be14-44bc-b22c-f61006b2c3ad.jpg" alt="Ruta" width="200"/> 
+
 
 
  
