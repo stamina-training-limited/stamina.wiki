@@ -41,16 +41,27 @@ A continuación se muestran algunas capturas de sus funcionalidades:
 
 <img src="https://user-images.githubusercontent.com/24291585/155282945-da85e9a7-a570-4267-8972-5cd2c05f3b53.jpg" alt="comentario strava" width="200"/>
 
+La app muestra las diferentes métricas extraidas de los entrenamientos del usuario. Informa sobre diferentes habitos y estado de salud del usuario. También muestra los objetivos alcanzados y cuales son los próximos retos que se le presentan al usuario para mantenerlo motivado.
+
 <img src="https://user-images.githubusercontent.com/24291585/155282960-2da2da8f-2fec-4882-a160-2bc8004bfadf.jpg" alt="comentario strava" width="200"/>
+
+Durante el entrenamiento, muestra una vista general del mapa, ruta del entrenamiento. También muestra métricas como tiempo, velocidad, ritmo y otras.
 
 <img src="https://user-images.githubusercontent.com/24291585/155282999-478ea09d-cf79-4266-9190-3a7e711b3e67.jpg" alt="comentario strava" width="200"/>
 
+En función de los objetivos del usuario, la aplicación ofrece diferentes planes de entrenamiento. Estos planis varían los ejercicios y los niveles de intensidad.
+
 <img src="https://user-images.githubusercontent.com/24291585/155283014-63e8181a-ad5e-4763-aefb-6007e9e1bb6f.jpg" alt="comentario strava" width="200"/>
+
+Aquí se muestra un ejemplo de entrenamiento para alguien que no ha hecho deporte nunca y quiere empezar a entrenarse. 
 
 <img src="https://user-images.githubusercontent.com/24291585/155283022-b651b1b4-85ed-4100-8a56-f4157e437971.jpg" alt="comentario strava" width="200"/>
 
+Cuando se realiza una ruta varias veces, la app compara tus mejores marcas con el entrenamiento que acabas de realizar. De esta forma ayuda a mantener la motivación y a marcar nuevos objetivos.
+
 <img src="https://user-images.githubusercontent.com/24291585/155283036-3270acf0-a7ab-487e-b108-ae0d0400113e.jpg" alt="comentario strava" width="200"/>
 
+También permite visualizar de forma global, como ha sido el nivel de entrenamiento cada día de la semana.
 
 # Nike Run Club: running tracker
 
