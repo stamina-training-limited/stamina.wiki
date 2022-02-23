@@ -6,4 +6,6 @@ Stamina también publicará contenido en distintas redes sociales, por lo que se
 
 Además, los dispositivos mostrarán un mapa con las rutas. Para ello, la aplicación se autenticará con una API de mapas (sin definir).
 
-[Arquitectura de comunicaciones](https://drive.google.com/file/d/1mBuISl-hXhnLXFA3CbGHikTbbg0Dwuu-/view?usp=sharing)
+<img src="https://user-images.githubusercontent.com/50220451/155386654-f2610070-32e6-4c28-9008-3c4d4b12949a.png" alt="stamina_arquitectura_comunicaciones" width="1000"/>
+
+
