@@ -1,4 +1,4 @@
-# Arquitectura de comunicaciones
+## Esquema
 
 En el siguiente esquema se muestra la arquitectura de comunicaciones del core de **Stamina**, sin tener en cuenta posibles iteraciones con ampliaciones de funcionalidades. En éste, se refleja que, cada usuario con un smartphone podrá utilizar la localización por GNSS y el acelerómetro. Información que será enviada por internet a un servidor de aplicaciones cloud (sin definir), posiblemente con base de datos propia. 
 
