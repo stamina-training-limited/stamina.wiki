@@ -4,8 +4,10 @@ En el siguiente esquema se muestra la arquitectura de comunicaciones del core de
 
 Stamina también publicará contenido en distintas redes sociales, por lo que será necesario la autenticación y comunicación con sus respectivas APIs (sin definir).
 
-Además, los dispositivos mostrarán un mapa con las rutas. Para ello, la aplicación se autenticará con una API de mapas (sin definir).
+Además, los dispositivos utilizarán los servicios de Google tanto para autenticarse como para mostrar los mapa con las rutas. Para ello, la aplicación  utilizará las APIs de Google Cloud y Google Maps respectivamente.
 
-<img src="https://user-images.githubusercontent.com/50220451/155386654-f2610070-32e6-4c28-9008-3c4d4b12949a.png" alt="stamina_arquitectura_comunicaciones" width="1000"/>
+<img src="https://user-images.githubusercontent.com/57926132/155739141-dc9ae6bf-2775-4ae0-908b-7a0b043761d7.png" alt="stamina_arquitectura_comunicaciones" width="1000"/>
+
+
 
 
