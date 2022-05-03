@@ -8,7 +8,7 @@ Stamina Training Limited
 
 **COO:** Manuel Couto Pintos
 
-**CTO:** Manuel Couto Carril
+**CTO:** 
 
 **CDO:** José Antonio Figueiras Martínez
 
