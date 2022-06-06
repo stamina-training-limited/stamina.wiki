@@ -4,11 +4,11 @@ Repositorio para la práctica de APM 2021/2022
 ## Nombre del equipo:
 Stamina Training Limited
 ## Miembros y roles:
-**CEO:** Pablo García Vila
+**CEO:** José Antonio Figueiras Martínez
 
 **COO:** Manuel Couto Pintos
 
-**CTO:** 
+**CTO:** Pablo García Vila
 
 **CDO:** José Antonio Figueiras Martínez
 
